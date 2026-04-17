@@ -1,190 +1,204 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LDCE Smart Campus Navigator</title>
+    <title>LDCE Campus Navigator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <h1>🎓 LDCE Smart Campus Navigator</h1>
-            <p>Navigate seamlessly across campus</p>
-            <div class="campus-badge">Smart Navigation System</div>
+
+  <!-- Left: Control Panel -->
+  <aside class="panel">
+
+    <!-- Panel Header -->
+    <div class="panel-header">
+      <div class="panel-brand">
+        <span class="brand-icon">🎓</span>
+        <div class="brand-text">
+          <span class="brand-name">LDCE</span>
+          <span class="brand-sub">Campus Navigator</span>
         </div>
-
-        <form id="navigationForm">
-            <div class="form-group">
-                <label for="source" class="form-label">
-                    📍 Source
-                </label>
-                <select id="source" name="source" class="form-select" required>
-                    <option value="">Choose source...</option>
-                    <optgroup label="📍 Current Location">
-                        <option value="current_location">📍 Your Location</option>
-                    </optgroup>
-
-                    <optgroup label="⛩️ Entry/Exit Gates">
-                        <option value="maingate">LDCE Main Gate</option>
-                        <option value="hostelgate">LDCE Hostel Gate</option>
-                    </optgroup>
-
-                    <optgroup label="🏢 Academic Blocks / 🎓 Departments">
-                        <option value="principaloffice">Block 0 - Principal Office</option>
-                        <option value="placementcell">Block 0 - Placement Cell</option>
-                        <option value="1">Block 1 - Library</option>
-                        <option value="1">Block 1 - Student Section</option>
-                        <option value="electrical">Block 2 - Electrical Engineering Department</option>
-                        <option value="computer">Block 2 - Computer Engineering Department</option>
-                        <option value="computer">Block 2 - AI-ML Engineering Department</option>
-                        <option value="ic">Block 2 - IC Engineering Department</option>
-                        <option value="civil">Block 2 - Civil Engineering Department</option>
-                        <option value="drawinghall">Block 3 - Civil Drawing Hall</option>
-                        <option value="drawinghall">Block 4 - Mechanical Drawing Hall</option>
-                        <option value="5">Block 5 - Workshop</option>
-                        <option value="appliedmechanics">Block 6 - Applied Mechanics Department</option>
-                        <option value="mechanical">Block 6 - Mechanical Engineering Department</option>
-                        <option value="mechanical">Block 6 - Robotics Engineering Department</option>
-                        <option value="7">Block 7</option>
-                        <option value="8">Block 8 - Textile Engineering Department</option>
-                        <option value="9">Block 9 - E.C Engineering Department</option>
-                        <option value="9">Block 9 - Env Engineering Department</option>
-                        <option value="10">Block 10 - IT Engineering Department</option>
-                        <option value="10">Block 10 - Biomedical Engineering Department</option>
-                        <option value="10">Block 10 - MCA</option>
-                        <option value="acpc">Block 11 - ACPC</option>
-                        <option value="12">Block 12 - Chemical Engineering Department</option>
-                        <option value="12">Block 12 - Rubber Engineering Department</option>
-                        <option value="12">Block 12 - Plastic Engineering Department</option>
-                    </optgroup>
-
-                    <optgroup label="🎓Student's">
-                        <option value="1">Student Section</option>
-                        <option value="studentstore">Student Store</option>
-                    </optgroup>
-
-                    
-                    <optgroup label="🏢 Campus Buildings">
-                        <option value="10">Anexee Building</option>
-                        <option value="1">LRC Library Block</option>
-                        <option value="principle_office">Block 0, Principal Office</option>
-                        <option value="student_store">Student Store LDCE</option>
-                        <option value="nss_office">NSS Office Buildings</option>
-                    </optgroup>
-                    <optgroup label="🏠 Hostels">
-                        <option value="hostel_a">Boys Hostel Block A</option>
-                        <option value="hostel_b">Boys Hostel Block B</option>
-                        <option value="hostel_c">Boys Hostel Block C</option>
-                        <option value="hostel_d">Boys Hostel Block D</option>
-                        <option value="hostel_e">Boys Hostel Block E</option>
-
-                    </optgroup>
-                    <optgroup label="🍽️ Food & Recreation">
-                        <option value="canteen">LD College Canteen</option>
-                        <option value="rabdi_tea_stall">Rabdi Tea Stall</option>
-                        <option value="ldcemess">LDCE Mess</option>
-                    </optgroup>
-                    <optgroup label="🌿 Outdoor Areas">
-                        <option value="civil_lawn">Civil Lawn LDCE</option>
-                        <option value="cricket_ground">L.D Engineering College Ground (Cricket Ground)</option>
-                    </optgroup>
-
-                    <optgroup label="🚌 Nearby Public Transport">
-                        <option value="brts">BRTS Bus Stop</option>
-                        <option value="amts">AMTS Bus Stop</option>
-                        <option value="metro">Commerce Six Road Metro Station</option>
-                    </optgroup>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="destination" class="form-label">
-                    🎯 Destination
-                </label>
-                <select id="destination" name="destination" class="form-select" required>
-                    <option value="">Choose destination...</option>
-
-                    <optgroup label="⛩️ Entry/Exit Gates">
-                        <option value="maingate">LDCE Main Gate</option>
-                        <option value="hostelgate">LDCE Hostel Gate</option>
-                    </optgroup>
-
-                    <optgroup label="🏢 Academic Blocks / 🎓 Departments">
-                        <option value="principaloffice">Block 0 - Principal Office</option>
-                        <option value="placementcell">Block 0 - Placement Cell</option>
-                        <option value="1">Block 1 - Library</option>
-                        <option value="1">Block 1 - Student Section</option>
-                        <option value="electrical">Block 2 - Electrical Engineering Department</option>
-                        <option value="computer">Block 2 - Computer Engineering Department</option>
-                        <option value="computer">Block 2 - AI-ML Engineering Department</option>
-                        <option value="ic">Block 2 - IC Engineering Department</option>
-                        <option value="civil">Block 2 - Civil Engineering Department</option>
-                        <option value="drawinghall">Block 3 - Civil Drawing Hall</option>
-                        <option value="drawinghall">Block 4 - Mechanical Drawing Hall</option>
-                        <option value="5">Block 5 - Workshop</option>
-                        <option value="appliedmechanics">Block 6 - Applied Mechanics Department</option>
-                        <option value="mechanical">Block 6 - Mechanical Engineering Department</option>
-                        <option value="mechanical">Block 6 - Robotics Engineering Department</option>
-                        <option value="7">Block 7</option>
-                        <option value="8">Block 8 - Textile Engineering Department</option>
-                        <option value="9">Block 9 - E.C Engineering Department</option>
-                        <option value="9">Block 9 - Env Engineering Department</option>
-                        <option value="10">Block 10 - IT Engineering Department</option>
-                        <option value="10">Block 10 - Biomedical Engineering Department</option>
-                        <option value="10">Block 10 - MCA</option>
-                        <option value="acpc">Block 11 - ACPC</option>
-                        <option value="12">Block 12 - Chemical Engineering Department</option>
-                        <option value="12">Block 12 - Rubber Engineering Department</option>
-                        <option value="12">Block 12 - Plastic Engineering Department</option>
-                    </optgroup>
-
-                    <optgroup label="🎓Student's">
-                        <option value="1">Student Section</option>
-                        <option value="studentstore">Student Store</option>
-                    </optgroup>
-
-                    
-                    <optgroup label="🏢 Campus Buildings">
-                        <option value="anexee_building">Anexee Building</option>
-                        <option value="1">LRC Library Block</option>
-                        <option value="principle_office">Block 0, Principal Office</option>
-                        <option value="nss_office">NSS Office Buildings</option>
-                        <option value="acpc">ACPC Building</option>
-                    </optgroup>
-                    <optgroup label="🏠 Hostels">
-                        <option value="hostel_a">Boys Hostel Block A</option>
-                        <option value="hostel_b">Boys Hostel Block B</option>
-                        <option value="hostel_d">Boys Hostel Block D</option>
-                        <option value="hostel_e">Boys Hostel Block E</option>
-                        <option value="hostel_g">Girls Hostel Block G</option>
-                    </optgroup>
-                    <optgroup label="🍽️ Food & Recreation">
-                        <option value="canteen">LD College Canteen</option>
-                        <option value="rabdi_tea_stall">Rabdi Tea Stall</option>
-                        <option value="ldcemess">LDCE Mess</option>
-                    </optgroup>
-                    <optgroup label="🌿 Outdoor Areas">
-                        <option value="civil_lawn">Civil Lawn LDCE</option>
-                        <option value="cricket_ground">L.D Engineering College Ground (Cricket Ground)</option>
-                    </optgroup>
-                    <optgroup label="🚌 Nearby Public Transport">
-                        <option value="brts">BRTS Bus Stop</option>
-                        <option value="amts">AMTS Bus Stop</option>
-                        <option value="metro">Commerce Six Road Metro Station</option>
-                    </optgroup>
-                </select>
-            </div>
-
-            <button type="submit" class="navigate-btn" id="navigateBtn">
-                🧭 Navigate
-                <span class="loading" id="loading"></span>
-            </button>
-
-            <div class="error-message" id="errorMessage"></div>
-        </form>
+      </div>
+      <div class="campus-badge">Google Maps Integration</div>
     </div>
-    <script src="app.js"></script>
+
+    <!-- Divider -->
+    <div class="panel-divider"></div>
+
+    <!-- Form -->
+    <form id="navigationForm" class="panel-form">
+
+      <div class="form-group">
+        <label for="source" class="form-label">📍 Start Location</label>
+        <select id="source" name="source" class="form-select" required>
+          <option value="">Select starting point…</option>
+          <optgroup label="📍 Current Location">
+            <option value="current_location">📍 Your Location</option>
+          </optgroup>
+          <optgroup label="⛩️ Entry/Exit Gates">
+            <option value="maingate">LDCE Main Gate</option>
+            <option value="hostelgate">LDCE Hostel Gate</option>
+          </optgroup>
+          <optgroup label="🏢 Academic Blocks / 🎓 Departments">
+            <option value="principaloffice">Block 0 - Principal Office</option>
+            <option value="placementcell">Block 0 - Placement Cell</option>
+            <option value="1">Block 1 - Library</option>
+            <option value="1">Block 1 - Student Section</option>
+            <option value="electrical">Block 2 - Electrical Engineering</option>
+            <option value="computer">Block 2 - Computer Engineering</option>
+            <option value="computer">Block 2 - AI-ML Engineering</option>
+            <option value="ic">Block 2 - IC Engineering</option>
+            <option value="civil">Block 2 - Civil Engineering</option>
+            <option value="drawinghall">Block 3 - Civil Drawing Hall</option>
+            <option value="drawinghall">Block 4 - Mechanical Drawing Hall</option>
+            <option value="5">Block 5 - Workshop</option>
+            <option value="appliedmechanics">Block 6 - Applied Mechanics</option>
+            <option value="mechanical">Block 6 - Mechanical Engineering</option>
+            <option value="mechanical">Block 6 - Robotics Engineering</option>
+            <option value="7">Block 7</option>
+            <option value="8">Block 8 - Textile Engineering</option>
+            <option value="9">Block 9 - E.C Engineering</option>
+            <option value="9">Block 9 - Env Engineering</option>
+            <option value="10">Block 10 - IT Engineering</option>
+            <option value="10">Block 10 - Biomedical Engineering</option>
+            <option value="10">Block 10 - MCA</option>
+            <option value="acpc">Block 11 - ACPC</option>
+            <option value="12">Block 12 - Chemical Engineering</option>
+            <option value="12">Block 12 - Rubber Engineering</option>
+            <option value="12">Block 12 - Plastic Engineering</option>
+          </optgroup>
+          <optgroup label="🏢 Campus Buildings">
+            <option value="10">Anexee Building</option>
+            <option value="1">LRC Library Block</option>
+            <option value="principle_office">Block 0, Principal Office</option>
+            <option value="student_store">Student Store LDCE</option>
+            <option value="nss_office">NSS Office Buildings</option>
+          </optgroup>
+          <optgroup label="🏠 Hostels">
+            <option value="hostel_a">Boys Hostel Block A</option>
+            <option value="hostel_b">Boys Hostel Block B</option>
+            <option value="hostel_c">Boys Hostel Block C</option>
+            <option value="hostel_d">Boys Hostel Block D</option>
+            <option value="hostel_e">Boys Hostel Block E</option>
+          </optgroup>
+          <optgroup label="🍽️ Food & Recreation">
+            <option value="canteen">LD College Canteen</option>
+            <option value="rabdi_tea_stall">Rabdi Tea Stall</option>
+            <option value="ldcemess">LDCE Mess</option>
+          </optgroup>
+          <optgroup label="🌿 Outdoor Areas">
+            <option value="civil_lawn">Civil Lawn LDCE</option>
+            <option value="cricket_ground">L.D Engineering College Ground</option>
+          </optgroup>
+          <optgroup label="🚌 Nearby Public Transport">
+            <option value="brts">BRTS Bus Stop</option>
+            <option value="amts">AMTS Bus Stop</option>
+            <option value="metro">Commerce Six Road Metro Station</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <!-- Route arrow connector -->
+      <div class="route-connector">
+        <div class="connector-line"></div>
+        <div class="connector-dot"></div>
+        <div class="connector-line"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="destination" class="form-label">🎯 End Location</label>
+        <select id="destination" name="destination" class="form-select" required>
+          <option value="">Select destination…</option>
+          <optgroup label="⛩️ Entry/Exit Gates">
+            <option value="maingate">LDCE Main Gate</option>
+            <option value="hostelgate">LDCE Hostel Gate</option>
+          </optgroup>
+          <optgroup label="🏢 Academic Blocks / 🎓 Departments">
+            <option value="principaloffice">Block 0 - Principal Office</option>
+            <option value="placementcell">Block 0 - Placement Cell</option>
+            <option value="1">Block 1 - Library</option>
+            <option value="1">Block 1 - Student Section</option>
+            <option value="electrical">Block 2 - Electrical Engineering</option>
+            <option value="computer">Block 2 - Computer Engineering</option>
+            <option value="computer">Block 2 - AI-ML Engineering</option>
+            <option value="ic">Block 2 - IC Engineering</option>
+            <option value="civil">Block 2 - Civil Engineering</option>
+            <option value="drawinghall">Block 3 - Civil Drawing Hall</option>
+            <option value="drawinghall">Block 4 - Mechanical Drawing Hall</option>
+            <option value="5">Block 5 - Workshop</option>
+            <option value="appliedmechanics">Block 6 - Applied Mechanics</option>
+            <option value="mechanical">Block 6 - Mechanical Engineering</option>
+            <option value="mechanical">Block 6 - Robotics Engineering</option>
+            <option value="7">Block 7</option>
+            <option value="8">Block 8 - Textile Engineering</option>
+            <option value="9">Block 9 - E.C Engineering</option>
+            <option value="9">Block 9 - Env Engineering</option>
+            <option value="10">Block 10 - IT Engineering</option>
+            <option value="10">Block 10 - Biomedical Engineering</option>
+            <option value="10">Block 10 - MCA</option>
+            <option value="acpc">Block 11 - ACPC</option>
+            <option value="12">Block 12 - Chemical Engineering</option>
+            <option value="12">Block 12 - Rubber Engineering</option>
+            <option value="12">Block 12 - Plastic Engineering</option>
+          </optgroup>
+          <optgroup label="🏢 Campus Buildings">
+            <option value="anexee_building">Anexee Building</option>
+            <option value="1">LRC Library Block</option>
+            <option value="principle_office">Block 0, Principal Office</option>
+            <option value="nss_office">NSS Office Buildings</option>
+            <option value="acpc">ACPC Building</option>
+          </optgroup>
+          <optgroup label="🏠 Hostels">
+            <option value="hostel_a">Boys Hostel Block A</option>
+            <option value="hostel_b">Boys Hostel Block B</option>
+            <option value="hostel_d">Boys Hostel Block D</option>
+            <option value="hostel_e">Boys Hostel Block E</option>
+            <option value="hostel_g">Girls Hostel Block G</option>
+          </optgroup>
+          <optgroup label="🍽️ Food & Recreation">
+            <option value="canteen">LD College Canteen</option>
+            <option value="rabdi_tea_stall">Rabdi Tea Stall</option>
+            <option value="ldcemess">LDCE Mess</option>
+          </optgroup>
+          <optgroup label="🌿 Outdoor Areas">
+            <option value="civil_lawn">Civil Lawn LDCE</option>
+            <option value="cricket_ground">L.D Engineering College Ground</option>
+          </optgroup>
+          <optgroup label="🚌 Nearby Public Transport">
+            <option value="brts">BRTS Bus Stop</option>
+            <option value="amts">AMTS Bus Stop</option>
+            <option value="metro">Commerce Six Road Metro Station</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <button type="submit" class="navigate-btn" id="navigateBtn">
+        🧭 Open in Google Maps
+        <span class="loading" id="loading"></span>
+      </button>
+
+      <div class="error-message" id="errorMessage"></div>
+    </form>
+
+    <!-- Panel Footer -->
+    <div class="panel-footer">
+      <span class="footer-label">LD College of Engineering · Ahmedabad</span>
+    </div>
+
+  </aside>
+
+  <!-- Right: Ambient background stage -->
+  <main class="stage">
+    <div class="stage-grid"></div>
+    <div class="stage-content">
+      <div class="stage-callout">
+        <div class="callout-line"></div>
+        <p class="callout-text">Select your route<br>on the left panel</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
 </body>
 </html>
